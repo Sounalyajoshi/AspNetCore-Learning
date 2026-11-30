@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASPNET_Projects\\AspNetCore-Learning\\ASP-Step1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB4BB51-7198-40EA-A601-96D20AD533DB}|ASP-Step1\\ASP-Step1.csproj|d:\\aspnet_projects\\aspnetcore-learning\\asp-step1\\asp-step1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB4BB51-7198-40EA-A601-96D20AD533DB}|ASP-Step1\\ASP-Step1.csproj|solutionrelative:asp-step1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB4BB51-7198-40EA-A601-96D20AD533DB}|ASP-Step1\\ASP-Step1.csproj|d:\\aspnet_projects\\aspnetcore-learning\\asp-step1\\asp-step1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6BB4BB51-7198-40EA-A601-96D20AD533DB}|ASP-Step1\\ASP-Step1.csproj|solutionrelative:asp-step1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ASPNET_Projects\\AspNetCore-Learning\\ASP-Step1\\ASP-Step1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASP-Step1\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ASPNET_Projects\\AspNetCore-Learning\\ASP-Step1\\ASP-Step1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASP-Step1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T07:41:33.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASPNET_Projects\\AspNetCore-Learning\\ASP-Step1\\ASP-Step1\\Program.cs",
+              "RelativeDocumentMoniker": "ASP-Step1\\Program.cs",
+              "ToolTip": "D:\\ASPNET_Projects\\AspNetCore-Learning\\ASP-Step1\\ASP-Step1\\Program.cs*",
+              "RelativeToolTip": "ASP-Step1\\Program.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:30:01.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
